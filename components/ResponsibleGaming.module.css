@@ -1,33 +1,38 @@
 .section {
-  background-color: var(--secondary);
+  background-color: var(--background);
   padding: 4rem 0;
+  border-top: 1px solid var(--border);
 }
 
 .wrapper {
-  background: rgba(255, 60, 60, 0.05);
-  border: 1px solid rgba(255, 60, 60, 0.2);
-  border-radius: var(--radius-md);
+  background: var(--secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
   overflow: hidden;
+  box-shadow: var(--shadow-dark);
 }
 
 .warningHeader {
-  background: rgba(255, 60, 60, 0.1);
+  background: rgba(0, 0, 0, 0.2);
   padding: 1.5rem 2rem;
   display: flex;
   align-items: center;
   gap: 1rem;
-  border-bottom: 1px solid rgba(255, 60, 60, 0.2);
+  border-bottom: 1px solid var(--border);
 }
 
 .icon {
   font-size: 1.8rem;
+  opacity: 0.8;
 }
 
 .warningHeader h2 {
-  color: #ff6b6b;
+  color: var(--text-primary);
   margin: 0;
   font-size: 1.3rem;
-  font-family: 'Inter', sans-serif;
+  font-family: var(--font-fjalla), sans-serif;
+  letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
 .content {
@@ -38,19 +43,22 @@
   color: var(--text-secondary);
   font-size: 1rem;
   line-height: 1.6;
-  margin-bottom: 2rem;
+  margin-bottom: 2.5rem;
 }
 
 .grid {
   display: grid;
-  grid-template-columns: 1.5fr 1fr;
+  grid-template-columns: 2fr 1fr;
   gap: 3rem;
 }
 
 .col h3 {
   color: var(--text-primary);
-  font-size: 1.1rem;
-  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  margin-bottom: 1.2rem;
+  font-family: var(--font-raleway), sans-serif;
+  border-bottom: 1px dashed var(--border);
+  padding-bottom: 0.8rem;
 }
 
 .list {
@@ -61,7 +69,7 @@
 .list li {
   color: var(--text-secondary);
   font-size: 0.95rem;
-  margin-bottom: 0.8rem;
+  margin-bottom: 1rem;
   display: flex;
   align-items: flex-start;
   gap: 10px;
@@ -70,42 +78,33 @@
 
 .list li::before {
   content: '•';
-  color: #ff6b6b;
+  color: var(--primary);
   font-size: 1.5rem;
   line-height: 1;
 }
 
-.helpline {
-  background: rgba(0,0,0,0.3);
+.age {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border);
   padding: 1.5rem;
   border-radius: var(--radius-sm);
-  border-left: 4px solid #ff6b6b;
   color: var(--text-secondary);
   font-size: 0.95rem;
-  margin-bottom: 1.5rem;
-}
-
-.helpline strong {
-  display: block;
-  font-size: 1.5rem;
-  color: #ff6b6b;
-  margin-top: 0.5rem;
-  font-family: 'Inter', sans-serif;
-}
-
-.age {
-  color: var(--text-muted);
-  font-size: 0.9rem;
   line-height: 1.6;
+  text-align: center;
 }
 
 .age strong {
-  color: var(--text-primary);
+  display: block;
+  font-size: 3rem;
+  color: var(--primary);
+  margin: 0.5rem 0;
+  font-family: var(--font-fjalla), sans-serif;
 }
 
 @media (max-width: 992px) {
   .grid {
     grid-template-columns: 1fr;
-    gap: 2rem;
+    gap: 2.5rem;
   }
 }

@@ -126,30 +126,32 @@ export default function LiveExchangeSimulator() {
             {match.teamA} v {match.teamB}
           </div>
           
-          <div className={styles.oddsGrid}>
-            {/* Back Odds (Blue) */}
-            {match.odds.back.map((odd, idx) => (
-              <button
-                key={`back-${idx}`}
-                className={`${styles.oddsBtn} ${odd !== null ? styles.backBtn : styles.emptyOdds}`}
-                onClick={() => handleBetClick(match.teamA, "Back", odd)}
-                disabled={odd === null}
-              >
-                <span>{odd !== null ? odd : "-"}</span>
-              </button>
-            ))}
-            
-            {/* Lay Odds (Pink) */}
-            {match.odds.lay.map((odd, idx) => (
-              <button
-                key={`lay-${idx}`}
-                className={`${styles.oddsBtn} ${odd !== null ? styles.layBtn : styles.emptyOdds}`}
-                onClick={() => handleBetClick(match.teamB, "Lay", odd)}
-                disabled={odd === null}
-              >
-                <span>{odd !== null ? odd : "-"}</span>
-              </button>
-            ))}
+          <div className={styles.oddsScrollContainer}>
+            <div className={styles.oddsGrid}>
+              {/* Back Odds (Blue) */}
+              {match.odds.back.map((odd, idx) => (
+                <button
+                  key={`back-${idx}`}
+                  className={`${styles.oddsBtn} ${odd !== null ? styles.backBtn : styles.emptyOdds}`}
+                  onClick={() => handleBetClick(match.teamA, "Back", odd)}
+                  disabled={odd === null}
+                >
+                  <span>{odd !== null ? odd : "-"}</span>
+                </button>
+              ))}
+              
+              {/* Lay Odds (Pink) */}
+              {match.odds.lay.map((odd, idx) => (
+                <button
+                  key={`lay-${idx}`}
+                  className={`${styles.oddsBtn} ${odd !== null ? styles.layBtn : styles.emptyOdds}`}
+                  onClick={() => handleBetClick(match.teamB, "Lay", odd)}
+                  disabled={odd === null}
+                >
+                  <span>{odd !== null ? odd : "-"}</span>
+                </button>
+              ))}
+            </div>
           </div>
         </div>
       </div>

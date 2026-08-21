@@ -59,9 +59,8 @@ export default function Home() {
     <div className="main-wrapper">
       <Navbar />
 
+      <SportsSidebar />
       <div className="layout-body-wrapper">
-        <SportsSidebar />
-
         <div className="layout-content-area">
           {/* Moving Marquee live ticker */}
           <div className="live-ticker-banner">

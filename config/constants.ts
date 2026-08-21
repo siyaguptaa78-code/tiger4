@@ -10,17 +10,17 @@ export const SITE_CONFIG = {
   // THEME CONFIGURATION & PRESETS
   // ==========================================
   theme: {
-    // Tiger365 Light Theme Color Palette
+    // Tiger365 Dark Premium Theme Color Palette
     primary: "#ff7a00", // Energetic Tiger Orange
     primaryHover: "#e06b00",
     primaryRgb: "255, 122, 0",
-    background: "#f4f6f9", // Light Grey background
-    secondary: "#ffffff", // Pure white for cards/sections
-    foreground: "#111111", // Dark text
-    textPrimary: "#111111",
-    textSecondary: "#4f5664",
-    textMuted: "#8f96a4",
-    border: "#e2e8f0",
+    background: "#0f1115", // Premium Dark Background
+    secondary: "#1a1d24", // Dark Card Background
+    foreground: "#ffffff", // Light text
+    textPrimary: "#ffffff",
+    textSecondary: "#a0a5b1",
+    textMuted: "#6b7280",
+    border: "#2a2e39",
   },
 
   description: "Get your official Tiger365 exchange ID instantly on WhatsApp. 24/7 customer support, fast UPI/Bank withdrawals, lowest deposits, and live sports and casino markets.",
@@ -64,10 +64,12 @@ export const SITE_CONFIG = {
       "hero",
       "live_exchange",
       "exchange_categories",
-      "sports",
-      "info",
+      "sports", // Casino/Game lobbies
+      "registration", // How Tiger365 Works
       "features",
       "withdrawal",
+      "info", // Platform Information
+      "banner1",
       "blog",
       "faq",
       "responsible"

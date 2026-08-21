@@ -56,6 +56,12 @@ export default function ExchangeCategories() {
     window.open(`${SITE_CONFIG.whatsappLink}?text=${text}`, "_blank");
   };
 
+  const getCardClass = (name: string) => {
+    if (name === "Cricket") return `${styles.card} ${styles.cardFeatured}`;
+    if (name === "Football" || name === "Tennis") return `${styles.card} ${styles.cardSecondary}`;
+    return `${styles.card} ${styles.cardCompact}`;
+  };
+
   return (
     <section className={styles.section} id="exchange-categories">
       <div className={styles.sectionHeader}>
@@ -66,7 +72,7 @@ export default function ExchangeCategories() {
         {CATEGORIES.map((cat) => (
           <div
             key={cat.id}
-            className={styles.card}
+            className={getCardClass(cat.name)}
             style={{ background: cat.gradient }}
             onClick={() => handleCategoryClick(cat.name)}
           >

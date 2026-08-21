@@ -6,42 +6,40 @@ export default function WithdrawalProcess() {
     <section className={`section-padding ${styles.section}`}>
       <div className="container">
         <h2 className="section-title text-center">
-          Tiger365 Exchange Withdrawal Process – Fast, Transparent, Guaranteed
+          Payment & Withdrawal Information
         </h2>
         <p className={`text-center ${styles.subtitle}`}>
-          The most common question we get from our clients is – "How and When Can I Withdraw My Winnings?" Well, at Tiger365 Exchange, we have a transparent, quick, and reliable withdrawal method. Simply follow the steps below:
+          Tiger365 Exchange offers a streamlined, secure, and reliable payment and withdrawal system to all players. Here are the supported payment gateways:
         </p>
 
         <div className={styles.methodsGrid}>
           <div className={styles.methodCard}>
             <div className={styles.icon}>📱</div>
-            <h3>UPI (GPay, PhonePe, Paytm)</h3>
-            <div className={styles.time}>Instant to 30 mins</div>
-            <p>Most Popular Mode<br/>As it is available to almost all smartphone users in India.</p>
+            <h3>UPI</h3>
+            <p>GPay, PhonePe, Paytm</p>
+            <p className={styles.methodDetails}>Fast, secure, and available to all smartphone users.</p>
           </div>
           
           <div className={styles.methodCard}>
             <div className={styles.icon}>🏦</div>
-            <h3>Bank Transfer (NEFT/IMPS)</h3>
-            <div className={styles.time}>1 to 2 hours</div>
-            <p>For large withdrawals and members who prefer digital banking.</p>
+            <h3>Bank Transfer</h3>
+            <p>NEFT / IMPS</p>
+            <p className={styles.methodDetails}>Recommended for larger withdrawals directly to your account.</p>
           </div>
 
           <div className={styles.methodCard}>
             <div className={styles.icon}>₿</div>
-            <h3>Crypto (USDT, Bitcoin)</h3>
-            <div className={styles.time}>5 to 15 mins</div>
-            <p>Available for crypto withdrawal members.</p>
+            <h3>Crypto</h3>
+            <p>USDT, Bitcoin</p>
+            <p className={styles.methodDetails}>Secure digital currency support for international players.</p>
           </div>
         </div>
 
         <div className={styles.recordsBox}>
-          <p className={styles.recordSub}>Real Members. Real Transactions. Real Amounts.</p>
-          <ul className={styles.recordList}>
-            <li><strong>Rajesh Sharma, Mumbai</strong> – ₹1,85,000 UPI 22 mins</li>
-            <li><strong>Priya Singh, Delhi</strong> – ₹45,000 Paytm 11 mins</li>
-            <li><strong>Suresh Patel, Bangalore</strong> – ₹2,50,000 Bank Transfers 18 mins</li>
-          </ul>
+          <p className={styles.recordSub}>Secure Payments & 24/7 Support</p>
+          <p style={{ color: "var(--text-secondary)", textAlign: "center", maxWidth: "600px", margin: "0 auto" }}>
+            All transactions are processed securely through verified payment gateways. If you have any questions about your deposits or withdrawals, our support team is available on WhatsApp 24/7.
+          </p>
         </div>
       </div>
     </section>

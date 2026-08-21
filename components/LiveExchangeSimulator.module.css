@@ -1,10 +1,11 @@
 .section {
   background-color: var(--secondary);
-  border-radius: 8px;
+  border-radius: var(--radius-lg);
   padding: 1.5rem;
   box-shadow: var(--shadow-dark);
   border: 1px solid var(--border);
   margin-bottom: 2rem;
+  overflow: hidden;
 }
 
 .titleWrapper {
@@ -12,14 +13,17 @@
   justify-content: space-between;
   align-items: center;
   margin-bottom: 1.5rem;
-  border-bottom: 2px solid var(--primary);
-  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
 }
 
 .titleWrapper h2 {
   font-size: 1.5rem;
   color: var(--text-primary);
   margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .titleWrapper span {
@@ -28,13 +32,13 @@
 }
 
 .exchangeHeader {
-  background-color: #3b2314; /* Dark brown header from the screenshot */
-  color: #ffffff;
-  padding: 8px 16px;
+  background: var(--gradient-gold);
+  color: #000000;
+  padding: 10px 16px;
   font-weight: 700;
   text-transform: uppercase;
   font-size: 0.9rem;
-  border-radius: 4px 4px 0 0;
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
   letter-spacing: 1px;
 }
 
@@ -44,18 +48,18 @@
 }
 
 .matchRow {
-  background-color: #ffffff;
-  border: 1px solid #e2e8f0;
+  background-color: var(--secondary);
+  border: 1px solid var(--border);
   border-top: none;
-  padding: 12px 16px;
+  padding: 14px 16px;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 12px;
   transition: var(--transition);
 }
 
 .matchRow:hover {
-  background-color: #f8fafc;
+  background-color: var(--secondary-hover);
 }
 
 .matchMeta {
@@ -68,13 +72,16 @@
 
 .matchTime {
   font-weight: 600;
-  color: #555555;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
 }
 
 .matchIndicators {
   display: flex;
   align-items: center;
-  gap: 5px;
+  gap: 8px;
 }
 
 .indicator {
@@ -83,6 +90,7 @@
   height: 8px;
   background-color: #10b981; /* active green */
   border-radius: 50%;
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.6);
 }
 
 .matchIcons {
@@ -96,11 +104,12 @@
   padding: 2px 6px;
   border-radius: 3px;
   text-transform: uppercase;
+  color: #ffffff;
 }
 
-.bm { background-color: #4b5563; color: white; }
-.f { background-color: #b91c1c; color: white; }
-.p { background-color: #d97706; color: white; }
+.bm { background-color: #374151; }
+.f { background-color: #991b1b; }
+.p { background-color: #b45309; }
 
 .matchDetails {
   display: flex;
@@ -112,15 +121,20 @@
 .teamName {
   font-size: 1.05rem;
   font-weight: 700;
-  color: #0b1e36;
+  color: var(--text-primary);
+  flex: 1;
+}
+
+.oddsScrollContainer {
+  width: 480px;
+  flex-shrink: 0;
 }
 
 .oddsGrid {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
   gap: 6px;
-  width: 480px;
-  flex-shrink: 0;
+  width: 100%;
 }
 
 .oddsBtn {
@@ -133,9 +147,8 @@
   font-weight: 700;
   font-size: 0.95rem;
   cursor: pointer;
-  transition: transform 0.1s ease;
+  transition: all 0.2s ease;
   user-select: none;
-  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
 }
 
 .oddsBtn:active {
@@ -143,29 +156,31 @@
 }
 
 .backBtn {
-  background-color: #a5d8ff; /* Sky blue BACK buttons from screenshot */
-  color: #004b87;
-  border: 1px solid #74c0fc;
+  background-color: #1e3a5f; /* Dark theme back */
+  color: #74c0fc;
+  border: 1px solid #2b4f7e;
 }
 
 .backBtn:hover {
-  background-color: #74c0fc;
+  background-color: #2b4f7e;
+  color: #ffffff;
 }
 
 .layBtn {
-  background-color: #ffc9c9; /* Pink LAY buttons from screenshot */
-  color: #c92a2a;
-  border: 1px solid #ffa8a8;
+  background-color: #5c2b2b; /* Dark theme lay */
+  color: #ffa8a8;
+  border: 1px solid #7a3a3a;
 }
 
 .layBtn:hover {
-  background-color: #ffa8a8;
+  background-color: #7a3a3a;
+  color: #ffffff;
 }
 
 .emptyOdds {
-  background-color: #f1f5f9;
-  color: #94a3b8;
-  border: 1px solid #e2e8f0;
+  background-color: #1f232b;
+  color: #4b5563;
+  border: 1px solid #2a2e39;
   cursor: not-allowed;
 }
 
@@ -177,19 +192,25 @@
     gap: 12px;
   }
   
-  .oddsGrid {
+  .oddsScrollContainer {
     width: 100%;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .oddsGrid {
+    width: 480px; /* Force minimum width to enable scrolling */
   }
 }
 
 @media (max-width: 500px) {
-  .oddsGrid {
-    grid-template-columns: repeat(6, 1fr);
-    gap: 4px;
+  .teamName {
+    font-size: 0.95rem;
   }
   
   .oddsBtn {
-    font-size: 0.8rem;
+    font-size: 0.85rem;
     height: 38px;
   }
 }
