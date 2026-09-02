@@ -1,6 +1,188 @@
 export const blogs = [
   {
     id: 1,
+    slug: "tiger365online-guide",
+    title: "Tiger365Online: Complete Guide to Sports, Cricket, Live Events, ID, Login and Platform Features",
+    excerpt: "Tiger365Online is a premier brand for online sports, cricket exchange markets, and gaming categories. Learn everything about ID setup, login security, settlement rules, payments, and responsible gaming.",
+    content: `
+      <p><strong>Tiger365Online</strong> is a brand searched by users looking for information about online sports, cricket, live events, gaming categories and account access. Searches such as <em>Tiger365Online</em>, <em>Tiger365Online login</em>, <em>Tiger365Online ID</em> and <em>Tiger365Online online</em> generally indicate that users want to understand the platform and its available features before accessing an account.</p>
+
+      <p>This guide explains the key things users should know when researching Tiger365Online, including sports coverage, cricket, live events, account management, login security, payments and responsible participation.</p>
+
+      <div style="background: rgba(243, 194, 66, 0.1); border-left: 4px solid #f3c242; border-radius: 8px; padding: 1.2rem; margin: 1.5rem 0; color: #f3c242; font-size: 0.95rem; line-height: 1.6;">
+        <strong>Important Legal Notice:</strong> Laws relating to online gaming and activities involving money vary between jurisdictions and can change. Users should verify the current legal requirements applicable to their location before participating.
+      </div>
+
+      <h2>What Is Tiger365Online?</h2>
+      <p>Tiger365Online is an online sports and gaming brand associated with the broader Tiger365 platform. Cricket is an important area of interest, while the wider platform also covers sports such as football, tennis, kabaddi, basketball and other sporting categories.</p>
+      <p>For users searching for Tiger365Online information, the most relevant topics are generally sports coverage, live events, account IDs, login access, gaming categories and transactions.</p>
+      <p>Online platforms can update their services, sports schedules and account procedures over time. Therefore, users should always check the current website information instead of depending on old screenshots, social-media posts or previously published guides.</p>
+
+      <h2>Tiger365Online Cricket</h2>
+      <p>Cricket is one of the strongest search interests associated with Tiger365Online. Indian cricket audiences follow domestic leagues, international series and major tournaments throughout the year. This makes cricket an important category for any online sports platform.</p>
+      <p>People searching for Tiger365Online cricket may be interested in:</p>
+      <ul>
+        <li><strong>Domestic Cricket:</strong> Ranji Trophy, Syed Mushtaq Ali Trophy, state championships.</li>
+        <li><strong>International Cricket:</strong> ICC World Cups, Champions Trophy, World Test Championship.</li>
+        <li><strong>T20 Competitions:</strong> Indian Premier League (IPL), Big Bash League (BBL), PSL, CPL.</li>
+        <li><strong>Format Coverage:</strong> One Day Internationals (ODIs) and multi-day Test matches.</li>
+        <li><strong>Live In-Play Markets:</strong> Ball-by-ball updates, session runs, and over-by-over rates.</li>
+      </ul>
+      <p>The exact events and markets available can change according to the cricket calendar. Users should also distinguish between following a cricket match and participating in an activity involving money. Understanding the rules of any particular activity is essential before making a financial decision.</p>
+
+      <h2>Tiger365Online Live Sports</h2>
+      <p>Live sports are different from pre-match information because conditions can change continuously. During a live cricket match, for example, the score, wickets, required run rate, overs remaining and other factors can change within seconds. Similarly, live football and tennis events can change rapidly as the match progresses.</p>
+      <p>People searching for <em>Tiger365Online live</em> should therefore understand that live environments require particular attention. Before participating in any live activity involving money, users should understand:</p>
+      <ul>
+        <li>The specific sport and official competition format</li>
+        <li>The real-time match status (weather interruptions, DRS reviews, delayed toss)</li>
+        <li>Playing conditions and participating team compositions</li>
+        <li>Specific market settlement terms during rain breaks or shortened overs</li>
+      </ul>
+
+      <h2>What Is a Tiger365Online ID?</h2>
+      <p>A <strong>Tiger365Online ID</strong> is an account identifier used to access an online gaming platform. An account ID can typically be associated with:</p>
+      <ul>
+        <li>User profile and personal preferences</li>
+        <li>Login credentials and authentication history</li>
+        <li>Account activity and sports market interactions</li>
+        <li>Verification status (KYC documentation)</li>
+        <li>Transaction history (deposits and withdrawals)</li>
+        <li>Customer-support requests and communication logs</li>
+      </ul>
+      <div style="background: rgba(239, 68, 68, 0.1); border: 1px solid rgba(239, 68, 68, 0.3); border-radius: 8px; padding: 1.2rem; margin: 1.5rem 0; color: #fca5a5;">
+        <strong>🔒 Security Alert:</strong> Users should treat their Tiger365Online ID and associated login credentials as private. An account ID should not be confused with a password or OTP. Never disclose authentication passwords, OTPs, or UPI PINs to anyone, including persons claiming to be support agents.
+      </div>
+
+      <h2>Tiger365Online Login: What Should Users Know?</h2>
+      <p>Searches for <em>Tiger365Online login</em> generally indicate that an existing user wants to access an account. Before entering credentials on any website, users should verify that they are visiting the authentic domain.</p>
+      <p>A basic login-security checklist includes:</p>
+      <ul>
+        <li>Confirm the exact website address in your browser address bar.</li>
+        <li>Look for a secure HTTPS connection and SSL padlock.</li>
+        <li>Never share your password with anyone.</li>
+        <li>Never disclose an OTP under any circumstances.</li>
+        <li>Avoid logging in from public or shared devices.</li>
+        <li>Do not save credentials on non-personal computers.</li>
+        <li>Change your password immediately if you suspect unauthorized access.</li>
+      </ul>
+
+      <h2>Sports Coverage Overview</h2>
+      <table>
+        <tr><th>Sport</th><th>Common Event Types</th></tr>
+        <tr><td>Cricket</td><td>T20, ODI, Test, IPL, and international league matches</td></tr>
+        <tr><td>Football</td><td>Premier League, Champions League, FIFA tournaments, domestic cups</td></tr>
+        <tr><td>Tennis</td><td>Grand Slams (Wimbledon, US Open), ATP and WTA tours</td></tr>
+        <tr><td>Kabaddi</td><td>Pro Kabaddi League (PKL), national and professional tournaments</td></tr>
+        <tr><td>Basketball</td><td>NBA, EuroLeague, FIBA international tournaments</td></tr>
+        <tr><td>Volleyball</td><td>International championships and professional leagues</td></tr>
+        <tr><td>Badminton</td><td>BWF Super Series, World Championships, individual & team events</td></tr>
+        <tr><td>Hockey</td><td>FIH Pro League, World Cup, and domestic premier competitions</td></tr>
+      </table>
+
+      <h2>Tiger365Online Gaming Categories</h2>
+      <p>Sports are not the only type of online entertainment associated with gaming platforms. Depending on the current services offered, users may encounter categories such as:</p>
+      <ul>
+        <li><strong>Poker:</strong> Texas Hold'em, Omaha, and multi-table tournaments.</li>
+        <li><strong>Roulette:</strong> European, American, and speed wheel variants.</li>
+        <li><strong>Teen Patti:</strong> Traditional Indian three-card live dealer tables.</li>
+        <li><strong>Blackjack:</strong> Classic 21 card game with diverse stakes.</li>
+        <li><strong>Baccarat:</strong> Fast-paced Player vs Banker card rounds.</li>
+        <li><strong>Andar Bahar:</strong> Popular 50/50 card guessing game.</li>
+        <li><strong>Live Casino:</strong> Crystal-clear HD streaming with professional human dealers.</li>
+        <li><strong>Virtual Sports:</strong> High-frequency automated simulations.</li>
+      </ul>
+      <p>Every game has its own rules, payout ratios, and risk profile. Games based on chance should not be treated as predictable income sources. Previous outcomes do not guarantee future results, and users should understand the mathematical risks before participating.</p>
+
+      <h2>Why Understanding Rules Matters</h2>
+      <p>A common mistake made by new users is focusing on access while ignoring the rules. For Tiger365Online, users should review the conditions relevant to the particular activity they are considering:</p>
+      <ul>
+        <li>Eligibility requirements and legal age restrictions</li>
+        <li>Mandatory account verification (KYC) procedures</li>
+        <li>Specific market settlement conditions (fancy bets, session overs)</li>
+        <li>Rules for cancelled events, rain-shortened matches, and abandoned fixtures</li>
+        <li>Payment terms, rollover requirements, and withdrawal conditions</li>
+      </ul>
+
+      <h2>Tiger365Online Payments & Financial Transactions</h2>
+      <p>Payment information is an important consideration when researching online gaming platforms. Before making a transaction, verify:</p>
+      <ul>
+        <li>Available payment methods (UPI, IMPS, Net Banking)</li>
+        <li>Minimum and maximum transaction limits</li>
+        <li>Identity verification requirements (KYC) before withdrawal</li>
+        <li>Turnaround processing times for deposits and payouts</li>
+        <li>Applicable platform charges or transaction fees</li>
+        <li>Action protocols in case of a failed or pending transaction</li>
+      </ul>
+      <p style="color: #f87171; font-weight: 600;">
+        ⚠️ Never transfer money to a personal bank account simply because someone on social media claims to be an authorized Tiger365Online representative.
+      </p>
+
+      <h2>Is Tiger365Online Safe?</h2>
+      <p>The question <em>"Is Tiger365Online safe?"</em> cannot be answered solely by promotional statements. Users should independently evaluate practical factors:</p>
+      <ul>
+        <li><strong>Website Security:</strong> Verified domain with valid SSL encryption.</li>
+        <li><strong>Account Security:</strong> Two-factor authentication / OTP protocols.</li>
+        <li><strong>Privacy Policy:</strong> Clear disclosures on data handling and user privacy.</li>
+        <li><strong>Payment Transparency:</strong> Predictable and prompt payout processing.</li>
+        <li><strong>Customer Support:</strong> Accessible 24/7 support channels to resolve balance disputes.</li>
+      </ul>
+
+      <h2>How to Avoid Fake Tiger365Online Websites</h2>
+      <p>Users searching for Tiger365Online online may encounter unofficial imitation pages or phishing links. Watch out for these warning signs:</p>
+      <ul>
+        <li>Slightly altered or misspelled domain names (e.g., extra characters or weird extensions)</li>
+        <li>Unofficial WhatsApp numbers or unsolicited social media messages</li>
+        <li>Direct requests for passwords, OTPs, or UPI PINs</li>
+        <li>Demands to transfer funds into personal bank accounts</li>
+        <li>Unrealistic claims of guaranteed 100% profits or fixed match winnings</li>
+      </ul>
+
+      <h2>Responsible Use of Tiger365Online</h2>
+      <p>Responsible participation is vital whenever money is involved. Users should establish a clear personal spending budget and never wager money needed for essential living expenses (rent, bills, groceries, healthcare). Chasing losses by increasing wager amounts after a bad outcome significantly increases financial risk.</p>
+      <div style="background: rgba(239, 68, 68, 0.08); border: 1px solid rgba(239, 68, 68, 0.2); border-radius: 8px; padding: 1.2rem; margin: 1.5rem 0;">
+        <h4 style="color: #fca5a5; margin-top: 0; margin-bottom: 0.5rem;">Warning Signs of Problem Gaming:</h4>
+        <ul style="margin: 0; padding-left: 1.2rem; color: #fecaca;">
+          <li>Spending beyond your pre-set budget limit</li>
+          <li>Increasing stakes to recover past losses</li>
+          <li>Borrowing money from others to continue playing</li>
+          <li>Hiding gaming activity from family or peers</li>
+          <li>Spending excessive hours gaming at the expense of work or health</li>
+        </ul>
+      </div>
+
+      <h2>Tiger365Online: New User Checklist</h2>
+      <table>
+        <tr><th>Area</th><th>What to Verify</th></tr>
+        <tr><td>Website</td><td>Correct domain and HTTPS encryption</td></tr>
+        <tr><td>Account</td><td>Registration and verification rules (KYC)</td></tr>
+        <tr><td>Login</td><td>Password strength and OTP confidentiality</td></tr>
+        <tr><td>Sports</td><td>Current match schedules and market availability</td></tr>
+        <tr><td>Gaming</td><td>Specific rules, odds, and risk characteristics</td></tr>
+        <tr><td>Payments</td><td>Supported methods, limits, and payout speeds</td></tr>
+        <tr><td>Privacy</td><td>Personal data handling and security policies</td></tr>
+        <tr><td>Support</td><td>Verified 24/7 customer service channels</td></tr>
+        <tr><td>Legal Status</td><td>Applicable local regulations in your state</td></tr>
+        <tr><td>Responsible Use</td><td>Personal bankroll and time limits</td></tr>
+      </table>
+
+      <h2>Frequently Asked Questions About Tiger365Online</h2>
+      <p><strong>What is Tiger365Online?</strong> Tiger365Online is an online sports and gaming brand associated with the broader Tiger365 ecosystem, covering sports categories, cricket markets, live events, account access, and platform features.</p>
+      <p><strong>What sports are associated with Tiger365Online?</strong> The wider Tiger365 ecosystem covers cricket, football, tennis, kabaddi, basketball, volleyball, badminton, and hockey.</p>
+      <p><strong>What is a Tiger365Online ID?</strong> A Tiger365Online ID is a unique account identifier used to access online services and manage sports market balances. Account credentials should always be kept private.</p>
+      <p><strong>What is Tiger365Online login?</strong> Tiger365Online login refers to accessing an existing account. Users should verify the official domain before entering their credentials.</p>
+      <p><strong>Does Tiger365Online cover cricket?</strong> Yes. Cricket is a primary sports category within the Tiger365 ecosystem, with comprehensive coverage of T20, ODI, Test matches, and live in-play markets.</p>
+      <p><strong>What should I check before making a payment?</strong> Check current deposit channels, minimum/maximum transaction limits, KYC verification requirements, withdrawal processing timelines, and applicable fees.</p>
+      <p><strong>Is Tiger365Online legal?</strong> The legal status of online money-based gaming depends on the user's specific state and local laws. Always check applicable local regulations before participating.</p>
+
+      <h2>Conclusion & Final Thoughts</h2>
+      <p>Tiger365Online is searched by users interested in online sports, live cricket events, and gaming entertainment. The most effective way to approach the platform is with knowledge and caution: verify the authentic website domain, understand market settlement rules, safeguard your login credentials, and practice disciplined bankroll management.</p>
+    `,
+    image: "/blogs/tiger365online-guide.jpg",
+    date: "September 2, 2026",
+  },
+  {
+    id: 2,
     slug: "nepal-premier-league-2026",
     title: "Nepal Premier League 2026: Dates, Teams, Schedule & Everything About NPL Season 3",
     excerpt: "The Nepal Premier League returns in late 2026 for season 3. Defending champions Lumbini Lions, all 8 teams, expected dates, past winners, how to watch and FAQs.",
@@ -72,4 +254,3 @@ export const blogs = [
     date: "July 10, 2026",
   },
 ];
-

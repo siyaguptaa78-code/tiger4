@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { blogs } from "@/data/blogs";
@@ -16,6 +17,41 @@ export async function generateStaticParams() {
   }));
 }
 
+export async function generateMetadata({ params }: BlogPageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const blog = blogs.find((b) => b.slug === slug);
+
+  if (!blog) {
+    return {};
+  }
+
+  return {
+    title: `${blog.title} | Tiger365 Online`,
+    description: blog.excerpt,
+    alternates: {
+      canonical: `/blog/${blog.slug}`,
+    },
+    openGraph: {
+      title: blog.title,
+      description: blog.excerpt,
+      url: `https://tiger365online.com/blog/${blog.slug}`,
+      images: [
+        {
+          url: blog.image.startsWith("http") ? blog.image : `https://tiger365online.com${blog.image}`,
+          alt: blog.title,
+        },
+      ],
+      type: "article",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: blog.title,
+      description: blog.excerpt,
+      images: [blog.image.startsWith("http") ? blog.image : `https://tiger365online.com${blog.image}`],
+    },
+  };
+}
+
 export default async function BlogPage({ params }: BlogPageProps) {
   const { slug } = await params;
   const blog = blogs.find((b) => b.slug === slug);
@@ -24,8 +60,38 @@ export default async function BlogPage({ params }: BlogPageProps) {
     notFound();
   }
 
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: blog.title,
+    description: blog.excerpt,
+    image: blog.image.startsWith("http") ? blog.image : `https://tiger365online.com${blog.image}`,
+    author: {
+      "@type": "Organization",
+      name: "Tiger365 Online Editorial Team",
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "Tiger365 Online",
+      logo: {
+        "@type": "ImageObject",
+        url: "https://tiger365online.com/logo.png",
+      },
+    },
+    datePublished: "2026-09-02",
+    dateModified: "2026-09-02",
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": `https://tiger365online.com/blog/${blog.slug}`,
+    },
+  };
+
   return (
     <div className={styles.blogPageWrapper}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <Navbar />
 
       <div className={styles.blogLayoutBody}>
@@ -57,6 +123,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
                 alt={blog.title}
                 fill
                 priority
+                sizes="(max-width: 900px) 100vw, 900px"
                 className={styles.articleImage}
               />
             </div>
