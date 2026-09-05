@@ -24,8 +24,8 @@ export const SITE_CONFIG = {
   },
 
   description: "Get your official Tiger365 exchange ID instantly on WhatsApp. 24/7 customer support, fast UPI/Bank withdrawals, lowest deposits, and live sports and casino markets.",
-  whatsappNumber: "916026703858",
-  whatsappLink: "https://wa.me/916026703858",
+  whatsappNumber: "918360750829",
+  whatsappLink: "https://wa.me/918360750829",
   url: "https://tiger365online.com",
 
   // ==========================================
