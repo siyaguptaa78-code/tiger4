@@ -205,12 +205,16 @@
 }
 
 @media (max-width: 500px) {
+  .oddsGrid {
+    width: 420px;
+  }
+
   .teamName {
-    font-size: 0.95rem;
+    font-size: 0.9rem;
   }
   
   .oddsBtn {
-    font-size: 0.85rem;
-    height: 38px;
+    font-size: 0.82rem;
+    height: 36px;
   }
 }

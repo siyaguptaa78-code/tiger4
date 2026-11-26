@@ -109,5 +109,9 @@
 @media (max-width: 576px) {
   .grid {
     grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .footer {
+    padding-top: 2.5rem;
   }
 }

@@ -65,8 +65,27 @@
   font-size: 1.2rem;
 }
 
-@media (max-width: 1080px) {
+@media (max-width: 1120px) {
   .sidebar {
-    top: 60px;
+    top: 64px;
+    padding: 0.35rem 0;
+  }
+  .sidebarList {
+    padding: 0 0.75rem;
+    gap: 8px;
+  }
+  .sidebarItem {
+    padding: 8px 14px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .sidebar {
+    top: 58px;
+  }
+  .sidebarItem {
+    padding: 7px 12px;
+    font-size: 0.75rem;
   }
 }

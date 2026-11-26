@@ -27,6 +27,14 @@ const faqs = [
   {
     q: "What age is required to use this platform?",
     a: "You must be 18 years or older. Age verification is mandatory during the WhatsApp onboarding process."
+  },
+  {
+    q: "How do I get an Online Cricket ID or Online Betting ID?",
+    a: "You can get an official Tiger 365 ID Online (also used as an Online Cricket ID and Online Betting ID) in under 60 seconds by clicking any WhatsApp Get ID button on Tiger365 Online."
+  },
+  {
+    q: "How does Tiger 365 ID Online compare to Reddy Book ID or Mahadev Book ID?",
+    a: "Tiger365 Online provides direct WhatsApp onboarding with a ₹100 minimum deposit, 15–30 minute UPI withdrawals, 24/7 support, and browser-based access without needing any APK download."
   }
 ];
 

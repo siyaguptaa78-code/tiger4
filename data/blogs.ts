@@ -253,4 +253,42 @@ export const blogs = [
     image: "https://tiger365.buzz/assets/img/home_exchange_games/4.webp",
     date: "July 10, 2026",
   },
+  {
+    id: 3,
+    slug: "online-cricket-id-and-betting-id-guide",
+    title: "Online Cricket ID & Online Betting ID Guide: Tiger 365 ID Online, Reddy Book ID & Mahadev Book ID Explained",
+    excerpt: "Looking for a trusted Online Cricket ID or Online Betting ID? Compare Tiger 365 ID Online, Reddy Anna Book ID, Reddy Book ID Official, and Mahadev Book ID, plus instant WhatsApp setup and safety tips.",
+    content: `
+      <p>Finding a reliable <strong>Online Cricket ID</strong> or <strong>Online Betting ID</strong> is the first step for users exploring live sports exchange markets in India. Whether you search for <strong>Tiger 365 ID Online</strong>, <strong>Cricket ID Online Bet</strong>, <strong>Reddy Anna Book ID</strong>, <strong>Reddy Book ID Official</strong>, or <strong>Mahadev Book ID</strong>, understanding how exchange IDs work helps you choose a safe, fast, and verified platform.</p>
+
+      <h2>What Is an Online Cricket ID &amp; Online Betting ID?</h2>
+      <p>An <strong>Online Cricket ID</strong> (also called an <strong>Online Betting ID</strong>) is a personal exchange account used to access live back-and-lay cricket odds, session markets, football, tennis, and live dealer casino lobbies. Instead of complicated sign-up forms, verified providers like <strong>Tiger365 Online</strong> issue your ID directly on WhatsApp in under 60 seconds.</p>
+
+      <h2>Tiger 365 ID Online vs. Reddy Book ID Official &amp; Mahadev Book ID</h2>
+      <p>Many players compare popular Indian exchange ecosystems before creating an account. Here is how <strong>Tiger 365 ID Online</strong> compares with other well-known search terms such as <strong>Reddy Anna Book ID</strong> and <strong>Mahadev Book ID</strong>:</p>
+      <table>
+        <tr><th>Feature</th><th>Tiger 365 ID Online</th><th>Typical Exchange Books (Reddy / Mahadev)</th></tr>
+        <tr><td>Registration Speed</td><td>Under 60 seconds via WhatsApp</td><td>Varies by agent</td></tr>
+        <tr><td>Minimum Deposit</td><td>₹100</td><td>₹100 – ₹500</td></tr>
+        <tr><td>Withdrawal Speed</td><td>15–30 min (UPI), 5–15 min (Crypto)</td><td>30 min – 24 hours</td></tr>
+        <tr><td>Mobile Access</td><td>Browser-ready (No APK needed)</td><td>Browser or APK</td></tr>
+        <tr><td>24/7 Support</td><td>Direct WhatsApp Support</td><td>Agent dependent</td></tr>
+      </table>
+
+      <h2>How to Get a Cricket ID Online Bet Account Safely</h2>
+      <ul>
+        <li><strong>Verify the Official Website:</strong> Always start from the official domain (<a href="https://tiger365online.com">https://tiger365online.com</a>) to avoid fake WhatsApp numbers.</li>
+        <li><strong>Start Small:</strong> Test deposit and withdrawal speed with the minimum ₹100 deposit before scaling up.</li>
+        <li><strong>Protect Credentials:</strong> Never share your password, OTP, or UPI PIN with anyone.</li>
+        <li><strong>Play Responsibly (18+):</strong> Set strict bankroll limits and treat sports exchange markets as entertainment.</li>
+      </ul>
+
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>How do I get a Tiger 365 ID Online?</strong> Click any WhatsApp or Get ID button on Tiger365 Online, share your preferred username, and receive your login credentials in under 60 seconds.</p>
+      <p><strong>Is an Online Cricket ID the same as an Online Betting ID?</strong> Yes. A single Tiger365 ID gives you access to cricket exchange markets as well as football, tennis, kabaddi, and live casino games.</p>
+      <p><strong>What should I check before choosing a Reddy Book ID or Mahadev Book ID alternative?</strong> Always check withdrawal speed, 24/7 customer support availability, minimum deposit limits, and whether you are dealing with an official verified portal.</p>
+    `,
+    image: "/blogs/tiger365online-guide.jpg",
+    date: "November 27, 2026",
+  },
 ];

@@ -401,6 +401,7 @@
 @media (max-width: 576px) {
   .casinoGrid {
     grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
   }
   .sportsGrid, .funGrid {
     grid-template-columns: 1fr;
@@ -413,16 +414,35 @@
     font-size: 0.95rem !important;
     padding: 14px 20px !important;
   }
+  .sliderCard {
+    flex: 0 0 135px;
+    height: 98px;
+    padding: 0.75rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .casinoGrid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* Horizontal category bar and game slider styles matching the screenshots */
 .categorySlider {
   display: flex;
-  overflow-x: auto;
+  flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 2rem;
   padding-bottom: 8px;
-  scrollbar-width: none;
+}
+
+@media (max-width: 768px) {
+  .categorySlider {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
 }
 
 .categorySlider::-webkit-scrollbar {
@@ -463,16 +483,14 @@
 }
 
 .horizontalSlider {
-  display: flex;
-  overflow-x: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
   gap: 12px;
   padding: 10px 0 20px 0;
-  scrollbar-width: thin;
   margin-bottom: 2rem;
 }
 
 .sliderCard {
-  flex: 0 0 160px;
   height: 110px;
   border-radius: 8px;
   padding: 1rem;
@@ -484,6 +502,13 @@
   cursor: pointer;
   transition: transform 0.2s ease;
   border: 1px solid rgba(255,255,255,0.1);
+}
+
+@media (max-width: 576px) {
+  .horizontalSlider {
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 10px;
+  }
 }
 
 .sliderCard:hover {

@@ -32,8 +32,8 @@ export const SITE_CONFIG = {
   // IMAGES CONFIGURATION
   // ==========================================
   images: {
-    heroBanner: "https://tiger365online.com/assets/img/banner1.png",
-    registrationBanner: "https://tiger365online.com/assets/img/casino-pic.png",
+    heroBanner: "/banners/banner1.png",
+    registrationBanner: "/banners/banner2.png",
     banners: {
       banner1: {
         src: "https://speedcdn.io/assets/casino_providers/mac88virtualgame.webp",
@@ -42,13 +42,13 @@ export const SITE_CONFIG = {
         height: 500
       },
       banner2: {
-        src: "https://tiger365online.com/assets/img/home_exchange_games/4.webp",
+        src: "/banners/banner3.png",
         alt: "Tiger365 Special Bonuses and Live Casino Promotions",
         width: 1000,
         height: 500
       },
       banner3: {
-        src: "https://tiger365online.com/assets/img/home_exchange_games/7.webp",
+        src: "/banners/banner4.png",
         alt: "Join Tiger365 Official Exchange",
         width: 1000,
         height: 500

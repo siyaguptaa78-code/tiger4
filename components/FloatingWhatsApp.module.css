@@ -1,0 +1,36 @@
+.floatingBtn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #25d366;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+  z-index: 999;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.floatingBtn:hover {
+  transform: translateY(-3px) scale(1.06);
+  background: #20ba5a;
+  box-shadow: 0 8px 25px rgba(37, 211, 102, 0.55);
+}
+
+@media (max-width: 1120px) {
+  .floatingBtn {
+    width: 48px;
+    height: 48px;
+    bottom: calc(82px + env(safe-area-inset-bottom, 0px));
+    right: 14px;
+  }
+
+  .floatingBtn svg {
+    width: 24px;
+    height: 24px;
+  }
+}

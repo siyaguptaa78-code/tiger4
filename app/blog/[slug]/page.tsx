@@ -26,8 +26,17 @@ export async function generateMetadata({ params }: BlogPageProps): Promise<Metad
   }
 
   return {
-    title: `${blog.title} | Tiger365 Online`,
+    title: `${blog.title}`,
     description: blog.excerpt,
+    keywords: [
+      blog.title,
+      "Tiger365 Online",
+      "Tiger 365",
+      "TigerOnline",
+      "Tiger Online",
+      "Tiger365 Pro ID",
+      "Tiger365 Exchange",
+    ],
     alternates: {
       canonical: `/blog/${blog.slug}`,
     },
@@ -60,6 +69,8 @@ export default async function BlogPage({ params }: BlogPageProps) {
     notFound();
   }
 
+  const isoDate = new Date(blog.date).toISOString().split("T")[0];
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -69,6 +80,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
     author: {
       "@type": "Organization",
       name: "Tiger365 Online Editorial Team",
+      url: "https://tiger365online.com",
     },
     publisher: {
       "@type": "Organization",
@@ -78,12 +90,37 @@ export default async function BlogPage({ params }: BlogPageProps) {
         url: "https://tiger365online.com/logo.png",
       },
     },
-    datePublished: "2026-09-02",
-    dateModified: "2026-09-02",
+    datePublished: isoDate,
+    dateModified: isoDate,
     mainEntityOfPage: {
       "@type": "WebPage",
       "@id": `https://tiger365online.com/blog/${blog.slug}`,
     },
+  };
+
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: "https://tiger365online.com",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Blog",
+        item: "https://tiger365online.com/blog",
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: blog.title,
+        item: `https://tiger365online.com/blog/${blog.slug}`,
+      },
+    ],
   };
 
   return (
@@ -91,6 +128,10 @@ export default async function BlogPage({ params }: BlogPageProps) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <Navbar />
 
