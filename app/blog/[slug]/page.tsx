@@ -3,8 +3,9 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { blogs } from "@/data/blogs";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
+import TigerNavbar from "@/components/tiger/TigerNavbar";
+import TigerFooter from "@/components/tiger/TigerFooter";
+// PREVIOUS: import Navbar from "@/components/Navbar"; import Footer from "@/components/Footer";
 import styles from "./page.module.css";
 
 interface BlogPageProps {
@@ -133,7 +134,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
-      <Navbar />
+      <TigerNavbar />
 
       <div className={styles.blogLayoutBody}>
         {/* Blog Sidebar */}
@@ -180,7 +181,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
             />
           </div>
           
-          <Footer />
+          <TigerFooter />
         </main>
       </div>
     </div>

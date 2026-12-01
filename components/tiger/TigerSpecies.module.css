@@ -1,0 +1,130 @@
+.section {
+  background: var(--background);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  max-width: 720px;
+  margin: 0 auto 1.75rem;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.filterBtn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 50px;
+  background: var(--secondary);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: var(--transition);
+}
+
+.filterBtn:hover,
+.filterBtn.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: var(--secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  transition: var(--transition);
+}
+
+.card:hover {
+  border-color: var(--primary);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-gold);
+}
+
+.cardTop {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.statusBadge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 50px;
+  background: rgba(var(--primary-rgb), 0.16);
+  color: var(--primary);
+}
+
+.highlight {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.cardTitle {
+  font-size: 1.4rem;
+  margin: 0.25rem 0 0;
+  color: var(--text-primary);
+}
+
+.scientific {
+  font-style: italic;
+  font-size: 0.88rem;
+  color: var(--primary);
+}
+
+.desc {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  flex: 1;
+}
+
+.specs {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.85rem;
+}
+
+.specs div {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.specs dt {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.specs dd {
+  color: var(--text-primary);
+  text-align: right;
+}

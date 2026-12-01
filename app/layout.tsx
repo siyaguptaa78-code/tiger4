@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Raleway, Fjalla_One } from "next/font/google";
 import "./globals.css";
 import { SITE_CONFIG } from "@/config/constants";
-import FloatingWhatsApp from "@/components/FloatingWhatsApp";
+// PREVIOUS: import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 
 const raleway = Raleway({ subsets: ["latin"], variable: "--font-raleway" });
 const fjallaOne = Fjalla_One({ weight: "400", subsets: ["latin"], variable: "--font-fjalla" });
@@ -14,96 +14,75 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://tiger365online.com'),
+  metadataBase: new URL("https://tiger365online.com"),
   verification: {
     google: "Z0_sy-MwgzhEg2dbTltgSG1LZ5lQgaLH2iQZ6NIAH6I",
   },
   title: {
-    default: `Tiger365 Online – Official Tiger 365 Pro ID & Exchange Guide | ${SITE_CONFIG.brand.name}`,
-    template: `%s | Tiger365 Online`,
+    default: "Tiger World – All Types of Tigers, Special Facts & Conservation",
+    template: "%s | Tiger World",
   },
-  description: SITE_CONFIG.description,
+  description:
+    "Explore all living tiger subspecies (Bengal, Siberian, Sumatran, Malayan, Indochinese, South China), rare white & golden tigers, and what makes tigers special.",
   keywords: [
     "Tiger",
-    "Tiger365",
-    "Tiger 365",
-    "TigerOnline",
-    "Tiger Online",
-    "Tiger 365 Online",
-    "Tiger365Online",
-    "Tiger365 Pro",
-    "Tiger 365 Pro",
-    "Tiger365 Pro ID",
-    "Tiger365 Exchange",
-    "Tiger Exchange",
-    "Tiger365 ID",
-    "Tiger 365 ID",
-    "Tiger Online ID",
-    "Tiger365 Login",
-    "Tiger Online Login",
-    "Genuine Betting IDs",
-    "Tiger365 Pro ID registration",
-    "Online Betting India",
-    "Cricket Betting ID",
-    "WhatsApp Betting ID",
-    "Online cricket id",
-    "Online betting id",
-    "Online id beting",
-    "Cricket id online bet",
-    "Tiger 365 id online",
-    "Online Mahadev book ID",
-    "Online Mahadve book ID",
-    "Online Reddyanna book id",
-    "Online Reddyanna book ide",
-    "Reddy book id official",
-    "Reddy Anna Book ID",
-    "Mahadev Book ID",
+    "Types of Tigers",
+    "Bengal Tiger",
+    "Siberian Tiger",
+    "Sumatran Tiger",
+    "Malayan Tiger",
+    "Indochinese Tiger",
+    "South China Tiger",
+    "White Tiger",
+    "Tiger Facts",
+    "Tiger Conservation",
+    "Panthera tigris",
   ],
-  applicationName: 'Tiger365 Online',
-  authors: [{ name: 'Tiger365 Online', url: 'https://tiger365online.com' }],
-  creator: 'Tiger365 Online',
-  publisher: 'Tiger365 Online',
-  category: 'Sports & Gaming',
+  applicationName: "Tiger World",
+  authors: [{ name: "Tiger World", url: "https://tiger365online.com" }],
+  creator: "Tiger World",
+  publisher: "Tiger World",
+  category: "Wildlife & Nature",
   alternates: {
-    canonical: '/',
+    canonical: "/",
   },
   openGraph: {
-    title: `Tiger365 Online – Official Tiger 365 Pro ID & Exchange Guide`,
-    description: SITE_CONFIG.description,
+    title: "Tiger World – All Types of Tigers, Special Facts & Conservation",
+    description:
+      "Learn about every tiger subspecies, unique stripe fingerprints, habitats, and global tiger conservation.",
     url: "https://tiger365online.com",
-    siteName: "Tiger365 Online",
+    siteName: "Tiger World",
     images: [
       {
-        url: "/banners/banner1.png",
+        url: "/hero_bg.png",
         width: 1200,
         height: 630,
-        alt: `${SITE_CONFIG.brand.name} Official`,
+        alt: "Tiger World Wildlife Guide",
       },
     ],
     locale: "en_IN",
     type: "website",
   },
   twitter: {
-    card: 'summary_large_image',
-    title: `Tiger365 Online – Official Tiger 365 Pro ID & Exchange Guide | ${SITE_CONFIG.brand.name}`,
-    description: SITE_CONFIG.description,
-    images: ["/banners/banner1.png"],
+    card: "summary_large_image",
+    title: "Tiger World – All Types of Tigers & Special Facts",
+    description:
+      "Explore all living tiger subspecies, rare genetic variants, and conservation.",
+    images: ["/hero_bg.png"],
   },
   icons: {
     icon: [
-      { url: '/favicon.ico', sizes: '32x32 48x48' },
-      { url: '/icon-192x192.png', sizes: '192x192', type: 'image/png' },
-      { url: '/icon-512x512.png', sizes: '512x512', type: 'image/png' },
+      { url: "/favicon.ico", sizes: "32x32 48x48" },
+      { url: "/icon-192x192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icon-512x512.png", sizes: "512x512", type: "image/png" },
     ],
-    shortcut: ['/favicon.ico'],
-    apple: [
-      { url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' },
-    ],
+    shortcut: ["/favicon.ico"],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
   },
   appleWebApp: {
     capable: true,
-    statusBarStyle: 'black-translucent',
-    title: 'Tiger365 Online',
+    statusBarStyle: "black-translucent",
+    title: "Tiger World",
   },
   robots: {
     index: true,
@@ -111,9 +90,9 @@ export const metadata: Metadata = {
     googleBot: {
       index: true,
       follow: true,
-      'max-video-preview': -1,
-      'max-image-preview': 'large',
-      'max-snippet': -1,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
     },
   },
 };
@@ -121,57 +100,27 @@ export const metadata: Metadata = {
 const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  name: "Tiger365 Online",
-  alternateName: [
-    "Tiger",
-    "Tiger365",
-    "Tiger 365",
-    "TigerOnline",
-    "Tiger Online",
-    "Tiger 365 Online",
-    "Tiger365Online",
-    "Tiger365 Pro",
-    "Tiger365 Pro ID",
-    "Tiger365 Exchange",
-    "Tiger Exchange",
-  ],
+  name: "Tiger World",
   url: "https://tiger365online.com",
   logo: "https://tiger365online.com/logo.png",
-  description: SITE_CONFIG.description,
+  description:
+    "Educational wildlife portal covering all living tiger subspecies, anatomy, habitats, and conservation.",
   knowsAbout: [
-    "Online Cricket ID",
-    "Online Betting ID",
-    "Tiger 365 ID Online",
-    "Cricket ID Online Bet",
-    "Reddy Anna Book ID",
-    "Reddy Book ID Official",
-    "Mahadev Book ID",
-    "Live Sports Exchange",
+    "Bengal Tiger",
+    "Siberian Tiger",
+    "Sumatran Tiger",
+    "Malayan Tiger",
+    "Indochinese Tiger",
+    "South China Tiger",
+    "White Tiger",
+    "Tiger Conservation",
   ],
-  sameAs: [SITE_CONFIG.whatsappLink],
-  contactPoint: {
-    "@type": "ContactPoint",
-    telephone: `+${SITE_CONFIG.whatsappNumber}`,
-    contactType: "customer support",
-    availableLanguage: ["English", "Hindi"],
-    areaServed: "IN",
-  },
 };
 
 const websiteJsonLd = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  name: "Tiger365 Online",
-  alternateName: [
-    "Tiger",
-    "Tiger365",
-    "Tiger 365",
-    "TigerOnline",
-    "Tiger Online",
-    "Tiger 365 Online",
-    "Tiger365Online",
-    "Tiger365 Pro",
-  ],
+  name: "Tiger World",
   url: "https://tiger365online.com",
   inLanguage: "en-IN",
 };
@@ -183,19 +132,19 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body 
+      <body
         className={`${raleway.variable} ${fjallaOne.variable}`}
         style={{
-          '--primary': SITE_CONFIG.theme.primary,
-          '--primary-hover': SITE_CONFIG.theme.primaryHover,
-          '--primary-rgb': SITE_CONFIG.theme.primaryRgb,
-          '--background': SITE_CONFIG.theme.background,
-          '--secondary': SITE_CONFIG.theme.secondary,
-          '--foreground': SITE_CONFIG.theme.foreground,
-          '--text-primary': SITE_CONFIG.theme.textPrimary,
-          '--text-secondary': SITE_CONFIG.theme.textSecondary,
-          '--text-muted': SITE_CONFIG.theme.textMuted,
-          '--border': SITE_CONFIG.theme.border,
+          "--primary": SITE_CONFIG.theme.primary,
+          "--primary-hover": SITE_CONFIG.theme.primaryHover,
+          "--primary-rgb": SITE_CONFIG.theme.primaryRgb,
+          "--background": SITE_CONFIG.theme.background,
+          "--secondary": SITE_CONFIG.theme.secondary,
+          "--foreground": SITE_CONFIG.theme.foreground,
+          "--text-primary": SITE_CONFIG.theme.textPrimary,
+          "--text-secondary": SITE_CONFIG.theme.textSecondary,
+          "--text-muted": SITE_CONFIG.theme.textMuted,
+          "--border": SITE_CONFIG.theme.border,
         } as React.CSSProperties}
       >
         <script
@@ -207,8 +156,23 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
         />
         {children}
-        <FloatingWhatsApp />
+        {/* PREVIOUS: <FloatingWhatsApp /> */}
       </body>
     </html>
   );
 }
+
+/*
+===============================================================================
+PREVIOUS METADATA & JSON-LD (COMMENTED OUT FOR FUTURE USE - DO NOT DELETE)
+===============================================================================
+export const oldMetadata: Metadata = {
+  title: {
+    default: `Tiger365 Online – Official Tiger 365 Pro ID & Exchange Guide | ${SITE_CONFIG.brand.name}`,
+    template: `%s | Tiger365 Online`,
+  },
+  description: SITE_CONFIG.description,
+  keywords: ["Tiger", "Tiger365", "Online cricket id", "Online betting id", ...],
+};
+===============================================================================
+*/

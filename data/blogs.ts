@@ -1,6 +1,90 @@
 export const blogs = [
   {
     id: 1,
+    slug: "all-types-of-tigers-guide",
+    title: "All Types of Tigers: Complete Guide to the 6 Living Subspecies & Rare Color Variants",
+    excerpt:
+      "Learn about every living tiger subspecies—Bengal, Siberian, Sumatran, Malayan, Indochinese, and South China—plus rare White and Golden Tabby tigers.",
+    content: `
+      <p>Tigers (<em>Panthera tigris</em>) are the largest members of the cat family and one of the most iconic apex predators on Earth. Today, scientists recognize <strong>6 living subspecies</strong> alongside rare genetic color variants.</p>
+
+      <h2>1. Royal Bengal Tiger (Panthera tigris tigris)</h2>
+      <p>Found primarily across India, Nepal, Bhutan, and Bangladesh, the Bengal tiger accounts for more than half of the world's wild tiger population. Males weigh 180–260 kg and thrive in grasslands, tropical forests, and the Sundarbans mangroves.</p>
+
+      <h2>2. Siberian / Amur Tiger (Panthera tigris altaica)</h2>
+      <p>The largest cat on Earth, inhabiting the snowy forests of the Russian Far East and northeast China. Thick winter fur and pale golden coats help them survive temperatures below -30°C.</p>
+
+      <h2>3. Sumatran Tiger (Panthera tigris sumatrae)</h2>
+      <p>Endemic to Sumatra Island in Indonesia, this is the smallest living tiger subspecies. Its closely packed stripes provide dense jungle camouflage, and partially webbed paws make it a strong swimmer.</p>
+
+      <h2>4. Malayan, Indochinese &amp; South China Tigers</h2>
+      <ul>
+        <li><strong>Malayan Tiger:</strong> Native to Peninsular Malaysia and critically endangered (~150 left in the wild).</li>
+        <li><strong>Indochinese Tiger:</strong> Inhabits remote mountainous forests across Thailand, Myanmar, and neighboring countries.</li>
+        <li><strong>South China Tiger:</strong> Historically native to southern China and now sustained in managed conservation breeding programs.</li>
+      </ul>
+
+      <h2>Rare Genetic Variants: White &amp; Golden Tigers</h2>
+      <p>White tigers and Golden Tabby tigers are not separate species—they are rare recessive color morphs of the Bengal tiger lineage.</p>
+    `,
+    image: "/hero_bg.png",
+    date: "December 1, 2026",
+  },
+  {
+    id: 2,
+    slug: "what-makes-tigers-special",
+    title: "What Makes Tigers Special? Unique Stripes, Night Vision, Roars & Swimming Power",
+    excerpt:
+      "Discover the biology and superpowers that make tigers unique: fingerprint-like stripes, 6× night vision, infrasound roars, and unmatched swimming ability.",
+    content: `
+      <p>Every detail of a tiger's anatomy is engineered for stealth, strength, and survival in diverse habitats—from icy taiga forests to humid mangrove deltas.</p>
+
+      <h2>Stripes Like Human Fingerprints</h2>
+      <p>No two tigers share the same stripe pattern. Even more remarkable, a tiger's skin itself carries the dark stripe pigmentation beneath its fur.</p>
+
+      <h2>6× Better Night Vision</h2>
+      <p>Thanks to a reflective <em>tapetum lucidum</em> layer behind the retina and abundant rod cells, tigers see up to six times better than humans in low light.</p>
+
+      <h2>Lovers of Water</h2>
+      <p>Unlike domestic cats, tigers actively seek out rivers and lakes to cool down and hunt. Individuals have been recorded swimming distances of over 20 kilometers.</p>
+
+      <h2>Infrasound Roar</h2>
+      <p>A tiger's roar can be heard over 3 kilometers away and contains low-frequency infrasound waves that startle and momentarily freeze prey.</p>
+    `,
+    image: "/banners/banner1.png",
+    date: "December 1, 2026",
+  },
+  {
+    id: 3,
+    slug: "tiger-conservation-india-and-world",
+    title: "Tiger Conservation: How Wild Tiger Populations Are Recovering Around the World",
+    excerpt:
+      "From ~3,200 wild tigers in 2010 to over 5,500 today—how habitat corridors, anti-poaching patrols, and community programs are saving Panthera tigris.",
+    content: `
+      <p>Over the past century, habitat loss and illegal poaching pushed wild tigers to the brink of extinction. Global conservation partnerships have begun reversing this decline.</p>
+
+      <h2>Key Conservation Strategies</h2>
+      <ul>
+        <li><strong>Protected Reserves &amp; Corridors:</strong> Connecting fragmented forests so tigers can disperse safely without inbreeding.</li>
+        <li><strong>Technology &amp; Ranger Patrols:</strong> Camera traps, acoustic sensors, and dedicated forest rangers protect critical habitats.</li>
+        <li><strong>Community Partnerships:</strong> Supporting local communities near tiger reserves reduces human-wildlife conflict.</li>
+      </ul>
+
+      <h2>A Hopeful Milestone</h2>
+      <p>India now hosts over 3,600 wild tigers—more than 70% of the global wild population—proving that dedicated conservation works.</p>
+    `,
+    image: "/banners/banner2.png",
+    date: "December 1, 2026",
+  },
+];
+
+/*
+===============================================================================
+PREVIOUS BLOGS (COMMENTED OUT FOR FUTURE USE - DO NOT DELETE)
+===============================================================================
+export const oldBlogs = [
+  {
+    id: 1,
     slug: "tiger365online-guide",
     title: "Tiger365Online: Complete Guide to Sports, Cricket, Live Events, ID, Login and Platform Features",
     excerpt: "Tiger365Online is a premier brand for online sports, cricket exchange markets, and gaming categories. Learn everything about ID setup, login security, settlement rules, payments, and responsible gaming.",
@@ -292,3 +376,5 @@ export const blogs = [
     date: "November 27, 2026",
   },
 ];
+===============================================================================
+*/
